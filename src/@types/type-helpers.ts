@@ -1,5 +1,6 @@
-/*
- * A collection of custom utility types that aid in type checking and ensuring strict type conformity
+/**
+ * A collection of custom utility types that aid in type checking and ensuring strict type conformity.
+ * @module
  */
 
 // biome-ignore assist/source/organizeImports: temporary until re-exports are removed

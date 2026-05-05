@@ -187,10 +187,10 @@ export class LearnMovePhase extends PlayerPartyMemberPokemonPhase {
         pokemon.usedTMs = [];
       }
       pokemon.usedTMs.push(this.moveId);
-      globalScene.phaseManager.tryRemovePhase("SelectModifierPhase");
+      globalScene.phaseManager.tryRemovePhase("SelectRewardPhase");
     } else if (this.learnMoveType === LearnMoveType.MEMORY) {
       if (this.cost === -1) {
-        globalScene.phaseManager.tryRemovePhase("SelectModifierPhase");
+        globalScene.phaseManager.tryRemovePhase("SelectRewardPhase");
       } else {
         if (!Overrides.WAIVE_ROLL_FEE_OVERRIDE) {
           globalScene.money -= this.cost;
