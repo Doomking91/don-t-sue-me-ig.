@@ -27,3 +27,5 @@ patchedDependencies:
 shellEmulator: true
 
 dedupePeers: true
+
+confirmModulesPurge: false
