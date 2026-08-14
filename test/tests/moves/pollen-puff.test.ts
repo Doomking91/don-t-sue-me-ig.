@@ -68,6 +68,6 @@ describe("Moves - Pollen Puff", () => {
     await game.phaseInterceptor.to("BerryPhase", false);
 
     expect(target.hp).not.toBe(target.getMaxHp());
-    expect(game.phaseInterceptor.log).not.toContain("PokemonHealPhase");
+    expect(game.phaseInterceptor.phaseLog).not.toContain("PokemonHealPhase");
   });
 });
